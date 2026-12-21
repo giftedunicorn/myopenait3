@@ -1,5 +1,6 @@
 {
   "name": "my-turborepo",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "scripts": {
     "build": "turbo build",
